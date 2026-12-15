@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+bin/
+obj/
+tmp/
+.env
+alignment.json
+camera_settings.json
+plotter_port.txt
+*.sqlite3
+*.log
