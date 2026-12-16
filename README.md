@@ -7,7 +7,7 @@
 ![PySide6](https://img.shields.io/badge/GUI-PySide6-41CD52?style=flat-square)
 ![MQTT](https://img.shields.io/badge/Integration-MQTT-660066?style=flat-square)
 
-[조영준의 구현 기여](#조영준의-구현-기여) · [하드웨어 구조](#하드웨어-구조) · [시연](#시연) · [가상 시험](#가상-시험)
+[조영준의 구현 기여](#조영준의-구현-기여) · [하드웨어 구조](#하드웨어-구조) · [가상 시험](#가상-시험)
 
 ## 조영준의 구현 기여
 
@@ -57,12 +57,6 @@
 | 원판 고정·마킹 | 보조 벨트가 정지하면 양쪽 서보가 원판을 고정합니다. 상단 CAM2가 좌표를 측정하고 NEMA17 스텝 모터와 리니어 레일을 사용하는 XY 플로터가 펜을 움직입니다. |
 | 배출·반출 | 불량 원판은 별도 수거함에 모입니다. 정상 팔레트는 AGV가 반출합니다. |
 
-## 시연
-
-[![원판이 보조 벨트에서 멈추고 고정부가 닫히는 모습](demo/preview.gif)](demo/wafer-marking-demo.mp4)
-
-팀 시연에서 **불량 원판 이송 → 고정 → CAM2 좌표 계산 → 펜 복귀와 배출** 구간을 발췌한 30초 영상입니다. [MP4 보기](demo/wafer-marking-demo.mp4)
-
 ## 시스템 흐름과 소스
 
 ```mermaid
@@ -101,6 +95,6 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe cam2\align_test.py --self-test tmp/cam2-test
 ```
 
-공개본에서 테스트 160개와 하위 테스트 21개를 통과했습니다. CAM2 가상 시험에서 좌표 보정, 원형 마킹, 펜 복귀, 자국 판정을 확인했습니다. 실물 운전은 위 팀 시연 영상에서 볼 수 있습니다.
+공개본에서 테스트 160개와 하위 테스트 21개를 통과했습니다. CAM2 가상 시험에서 좌표 보정, 원형 마킹, 펜 복귀, 자국 판정을 확인했습니다.
 
 [R5 실행 코드와 모듈 안내](marking/README.md) · [팀 원본의 장비 설정 및 현장 실행 절차](https://github.com/smlee11-hash/Moble-Final-Team-Project/blob/1eb43ea5b7023cb9400539a74d31a35dc779a819/marking/docs/CAM2_자동마킹_사용법.md)
